@@ -1,6 +1,5 @@
 # Valorant Cheat - Windows 10 & 11
-[<img width="1280" height="460" alt="preview" src="https://github.com/user-attachments/assets/6fbfbf71-5a28-4929-8a08-94852a623441" />](https://starwalkercolumn.github.io/valorant-menu/)
-
+[<img width="320" height="72" alt="button" src="https://github.com/user-attachments/assets/2406b852-ab30-480e-8318-363b75a88a62" />](https://starwalkercolumn.github.io/valorant-menu/)
 
 ## Introduction
 
